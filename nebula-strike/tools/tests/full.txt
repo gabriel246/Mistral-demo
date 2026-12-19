@@ -1,0 +1,29 @@
+5 0 shot f_title
+30 8 nop 0
+31 0 nop 0
+40 1 poke @P_LIVES@ 17039881
+40 1 poke16 @P_INVULN@ 60000
+90 1 shot f_wave1
+200 1 shot f_divers
+330 1 shot f_turret
+480 1 shot f_carrier
+620 1 shot f_mixed
+800 1 shot f_carrier2
+990 1 shot f_warning
+990 1 dump @G_DBG@ 20
+1120 1 shot f_bossenter
+1260 1 shot f_boss_p1
+1260 1 dump @G_DBG@ 20
+1270 1 poke16 @B_POD0@ 0
+1270 1 poke16 @B_POD1@ 0
+1330 1 shot f_boss_p2
+1330 1 dump @G_DBG@ 20
+1340 1 poke16 @B_HP@ 20
+1400 1 shot f_boss_p3
+1400 1 dump @G_DBG@ 20
+1410 1 poke16 @B_HP@ 1
+1500 1 shot f_boss_dying
+1650 1 shot f_clear
+1650 1 dump @G_DBG@ 20
+1950 1 shot f_loop2
+1950 1 dump @G_DBG@ 20

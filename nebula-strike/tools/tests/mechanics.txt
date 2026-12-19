@@ -1,0 +1,28 @@
+30 8 nop 0
+31 0 nop 0
+60 1 nop 0
+100 1 dump @G_DBG@ 20
+120 3 nop 0
+121 1 nop 0
+130 1 dump @G_DBG@ 20
+130 1 shot m_bomb
+200 0x21 nop 0
+220 0x21 dump @G_DBG@ 20
+220 0x221 nop 0
+240 0x221 dump @G_DBG@ 20
+240 0x221 shot m_focus
+300 9 nop 0
+301 1 nop 0
+310 1 dump @G_PAUSED@ 1
+320 9 nop 0
+321 1 nop 0
+330 1 dump @G_PAUSED@ 1
+400 0x41 poke16 @P_LIVES@ 513
+400 0x41 nop 0
+600 0 nop 0
+700 0 dump @G_DBG@ 20
+700 0 shot m_gameover
+720 8 nop 0
+721 0 nop 0
+760 0 dump @G_DBG@ 20
+760 0 shot m_title2

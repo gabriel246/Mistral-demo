@@ -1,0 +1,9 @@
+5 0 dump 0x0600E000 512
+5 0 shot h_title
+30 8 nop 0
+31 0 nop 0
+40 1 poke @P_LIVES@ 17039881
+40 1 poke16 @P_INVULN@ 60000
+1260 1 dump 0x0600E000 512
+1260 1 shot h_boss
+1950 1 dump 0x0600E000 512
