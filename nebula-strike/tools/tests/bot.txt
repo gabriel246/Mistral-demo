@@ -1,0 +1,116 @@
+30 8 nop 0
+31 0 nop 0
+40 11 nop 0
+80 51 nop 0
+120 a1 nop 0
+160 21 nop 0
+200 11 nop 0
+240 51 nop 0
+280 a1 nop 0
+320 21 nop 0
+360 11 nop 0
+400 51 nop 0
+440 a1 nop 0
+480 21 nop 0
+520 11 nop 0
+560 51 nop 0
+600 a1 nop 0
+640 21 nop 0
+680 11 nop 0
+720 51 nop 0
+760 a1 nop 0
+800 21 nop 0
+840 11 nop 0
+880 51 nop 0
+920 a1 nop 0
+960 21 nop 0
+1000 11 nop 0
+1040 51 nop 0
+1080 a1 nop 0
+1120 21 nop 0
+1160 11 nop 0
+1200 51 nop 0
+1240 a1 nop 0
+1280 21 nop 0
+1320 11 nop 0
+1360 51 nop 0
+1400 a1 nop 0
+1440 21 nop 0
+1480 11 nop 0
+1520 51 nop 0
+1560 a1 nop 0
+1600 21 nop 0
+1640 11 nop 0
+1680 51 nop 0
+1720 a1 nop 0
+1760 21 nop 0
+1800 11 nop 0
+1840 51 nop 0
+1880 a1 nop 0
+1920 21 nop 0
+1960 11 nop 0
+2000 51 nop 0
+2040 a1 nop 0
+2080 21 nop 0
+2120 11 nop 0
+2160 51 nop 0
+2200 a1 nop 0
+2240 21 nop 0
+2280 11 nop 0
+2320 51 nop 0
+2360 a1 nop 0
+2400 21 nop 0
+2440 11 nop 0
+2480 51 nop 0
+2520 a1 nop 0
+2560 21 nop 0
+2600 11 nop 0
+2640 51 nop 0
+2680 a1 nop 0
+2720 21 nop 0
+2760 11 nop 0
+2800 51 nop 0
+2840 a1 nop 0
+2880 21 nop 0
+2920 11 nop 0
+2960 51 nop 0
+3000 a1 nop 0
+3040 21 nop 0
+3080 11 nop 0
+3120 51 nop 0
+3160 a1 nop 0
+3200 21 nop 0
+3240 11 nop 0
+3280 51 nop 0
+3320 a1 nop 0
+3360 21 nop 0
+3400 11 nop 0
+3440 51 nop 0
+3480 a1 nop 0
+3520 21 nop 0
+3560 11 nop 0
+100 1 dump @G_DBG@ 20
+250 1 dump @G_DBG@ 20
+400 1 dump @G_DBG@ 20
+550 1 dump @G_DBG@ 20
+700 1 dump @G_DBG@ 20
+850 1 dump @G_DBG@ 20
+1000 1 dump @G_DBG@ 20
+1150 1 dump @G_DBG@ 20
+1300 1 dump @G_DBG@ 20
+1450 1 dump @G_DBG@ 20
+1600 1 dump @G_DBG@ 20
+1750 1 dump @G_DBG@ 20
+1900 1 dump @G_DBG@ 20
+2050 1 dump @G_DBG@ 20
+2200 1 dump @G_DBG@ 20
+2350 1 dump @G_DBG@ 20
+2500 1 dump @G_DBG@ 20
+2650 1 dump @G_DBG@ 20
+2800 1 dump @G_DBG@ 20
+2950 1 dump @G_DBG@ 20
+3100 1 dump @G_DBG@ 20
+3250 1 dump @G_DBG@ 20
+3400 1 dump @G_DBG@ 20
+3550 1 dump @G_DBG@ 20
+3500 1 shot bot_end

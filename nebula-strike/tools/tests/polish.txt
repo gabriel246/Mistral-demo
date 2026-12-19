@@ -1,0 +1,9 @@
+5 0 shot p_title
+30 8 nop 0
+31 0 nop 0
+60 1 nop 0
+120 3 nop 0
+121 1 nop 0
+124 1 shot p_bombflash
+130 1 dump @G_DBG@ 20
+130 1 dump 0x04000050 2
